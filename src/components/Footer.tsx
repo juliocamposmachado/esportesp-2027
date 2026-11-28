@@ -86,8 +86,14 @@ export function Footer() {
 
         <div className="mt-8 border-t border-white/5 pt-6 text-center">
           <p className="text-sm font-medium text-white">
-            ESPORTESP 2027 — Desenvolvendo o esporte, conectando parcerias e transformando
-            oportunidades em impacto social.
+            ESPORTESP 2027
+
+Desenvolvendo o esporte, conectando instituições e empresas e transformando oportunidades em desenvolvimento humano e impacto social.
+
+Uma iniciativa estratégica para fortalecer projetos esportivos, ampliar oportunidades, mobilizar parcerias e construir caminhos sustentáveis de transformação por meio do esporte.
+
+Concepção e desenvolvimento estratégico:
+Julio Cesar Campos Machado
           </p>
           <p className="mt-2 text-xs text-royal-200/40">
             © {new Date().getFullYear()} EsporteSP · Material institucional de planejamento
